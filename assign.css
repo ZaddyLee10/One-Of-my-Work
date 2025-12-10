@@ -1,0 +1,57 @@
+.start{
+    display: flex;
+    padding: 1px 1px;
+    list-style: none;
+}
+.cont{
+    text-align: center;
+    background: url(images/original-db86a8da0d1deb1bfc2462823f05faab.webp) no-repeat;
+    background-size: cover;
+    padding: 150px 200px;
+}
+.third{
+    background: blue;
+}
+.third1{
+    display: flex;
+    margin-right: 150px;
+    margin-left: 350px;
+    padding: 7px 7px;
+}
+.fourth{
+    background: url(images/e05885100659781.Y3JvcCw4MTgsNjQwLDIyLDA.png) no-repeat;
+    background-size: cover;
+    padding: 300px 300px;
+}
+.fifth{
+    text-align: center;
+}
+.fifth1{
+    display: flex;
+    margin-left: 390px;
+}
+.sixth{
+    display: flex;
+}
+.sixth1{
+    background: papayawhip;
+    padding: 50px 250px;
+}
+.seventh{
+    background: url(images/2750-Demco-Green-Bay-6-13-19.jpg)no-repeat ;
+    background-size: cover;
+    padding: 200px 200px;
+}
+.seventh1{
+    text-align: center;
+    background: white;
+    padding: 20px 20px;
+    width: 500px;
+    margin-left: 200px;
+}
+.eight{
+    text-align: center;
+}
+.eight2{
+    display: flex;
+}
